@@ -1,0 +1,242 @@
+.right-panel {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.right-panel-header {
+    flex: 0 0 auto;
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: white;
+}
+
+.right-panel-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.right-panel-content {
+    flex: 1 1 auto;
+    overflow: auto;
+    padding: 1rem;
+}
+
+.sequence-diagram-container {
+    width: 100%;
+    height: 100%;
+}
+
+.sequence-diagram-container svg {
+    width: 100%;
+    min-width: 800px;
+    height: auto;
+}
+
+/* Node Events View */
+.node-events-view {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.node-events-view-empty {
+    text-align: center;
+    padding: 3rem;
+    color: #6b7280;
+}
+
+.node-events-view-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.node-events-view-header h2 {
+    margin: 0 0 1rem 0;
+    font-size: 1.75rem;
+    color: #1f2937;
+}
+
+.node-info-summary {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+.node-info-row {
+    display: flex;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.node-info-row:last-child {
+    border-bottom: none;
+}
+
+.node-info-label {
+    font-weight: 600;
+    color: #6b7280;
+    width: 140px;
+    flex-shrink: 0;
+}
+
+.node-info-value {
+    color: #1f2937;
+    flex: 1;
+}
+
+.monospace {
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+    word-break: break-all;
+}
+
+/* Events Timeline */
+.events-timeline {
+    position: relative;
+    padding-left: 2rem;
+}
+
+.event-item {
+    position: relative;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.event-item:last-child {
+    border-bottom: none;
+}
+
+.event-marker {
+    position: absolute;
+    left: -2rem;
+    top: 0.25rem;
+}
+
+.event-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 0 2px currentColor;
+}
+
+.event-dot.status-active {
+    color: #3b82f6;
+}
+
+.event-dot.status-completed {
+    color: #10b981;
+}
+
+.event-dot.status-stopped {
+    color: #f59e0b;
+}
+
+.event-dot.status-aborted {
+    color: #ef4444;
+}
+
+.event-content {
+    margin-left: 1rem;
+}
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.event-header-left {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.event-role {
+    padding: 0.25rem 0.5rem;
+    background-color: #f3f4f6;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    color: #6b7280;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.event-status {
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.event-status.status-active {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.event-status.status-completed {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.event-status.status-stopped {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.event-status.status-aborted {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.event-time {
+    color: #6b7280;
+    font-size: 0.875rem;
+    font-family: monospace;
+}
+
+.event-details {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.375rem;
+    padding: 0.75rem;
+}
+
+.event-detail-row {
+    display: flex;
+    padding: 0.25rem 0;
+}
+
+.detail-label {
+    font-weight: 500;
+    color: #6b7280;
+    width: 100px;
+    flex-shrink: 0;
+}
+
+.detail-value {
+    color: #1f2937;
+}
+
+.termination-reason {
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.termination-reason .detail-label {
+    color: #ef4444;
+}
+
+.termination-reason .detail-value {
+    color: #991b1b;
+    font-weight: 500;
+}

@@ -1,0 +1,21 @@
+[workspace]
+members = [
+    "tfs_visualizer_types",
+    "tfs_visualizer_server",
+    "tfs_visualizer_client",
+]
+
+[package]
+name = "tfs_visualizer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tfs_visualizer_types = { path = "tfs_visualizer_types" }
+tfs_visualizer_server = { path = "tfs_visualizer_server" }
+tfs_visualizer_client = { path = "tfs_visualizer_client" }
+tokio = { version = "1.0", features = ["full"] }
+
+[[example]]
+name = "http_client_demo"
+path = "examples/http_client_demo.rs"

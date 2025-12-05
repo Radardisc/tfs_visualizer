@@ -1,0 +1,30 @@
+[package]
+name = "tfs_visualizer_server"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "tfs_visualizer_server"
+path = "src/main.rs"
+
+[lib]
+name = "tfs_visualizer_server"
+path = "src/lib.rs"
+
+[dependencies]
+tfs_visualizer_types = { path = "../tfs_visualizer_types" }
+tokio = { version = "1.0", features = ["full"] }
+warp = "0.3"
+futures = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.0", features = ["serde", "v4"] }
+tokio-stream = "0.1"
+include_dir = "0.7"
+mime_guess = "2.0"
+http = "0.2"
+clap = { version = "4.0", features = ["derive"] }
+
+[dev-dependencies]
+rand = "0.8"
+chrono = "0.4"

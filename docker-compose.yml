@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  visualizer:
+    build:
+      context: .
+      dockerfile: tfs_visualizer_server/Dockerfile
+    ports:
+      - "9001:9001"
+    environment:
+      - RUST_LOG=info
+    command: ["--port", "9001"]
+    container_name: tfs-visualizer-server
+    restart: unless-stopped
